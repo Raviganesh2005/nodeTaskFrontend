@@ -1,0 +1,38 @@
+.profile-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.profile-container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.profile-container p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.profile-container p strong {
+    color: #2c3e50;
+}
+
+.profile-container p[style*="color: red"] {
+    color: #e74c3c;
+    /* error messages */
+}
+
+.profile-container div {
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+}
+
+.profile-container div p {
+    margin: 8px 0;
+}
